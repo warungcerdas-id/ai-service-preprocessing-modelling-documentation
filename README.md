@@ -35,7 +35,7 @@ flowchart LR
 
 > **Full Dataset Hosting (~904 MB):**
 > To keep this GitHub repository lightweight and fast to clone, the large binary dataset directories (`data/raw/`, `data/extracted_frames/`, `data/clean_views/`, `data/backgrounds/`, `data/yolo_dataset/` — ~904 MB combined) are excluded via `.gitignore` and archived externally.
-> - **External Dataset Archive:** *(Add Hugging Face Dataset or Google Drive link here after running [`scripts/upload_dataset_to_hf.py`](scripts/upload_dataset_to_hf.py))*
+> - **External Dataset Archive (Hugging Face Datasets):** https://huggingface.co/datasets/ali1618/warungcerdas-sku-dataset *(published via [`scripts/upload_dataset_to_hf.py`](scripts/upload_dataset_to_hf.py))*
 
 ---
 
