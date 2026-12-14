@@ -1,0 +1,112 @@
+{
+  "model": "models\\warung_yolo11s_best.onnx",
+  "iou_threshold": 0.45,
+  "cross_class_iou": 0.65,
+  "selected_production_conf": 0.6,
+  "sweep": [
+    {
+      "conf_threshold": 0.35,
+      "val_exact_sku": 376,
+      "val_total": 420,
+      "val_exact_sku_pct": 89.52,
+      "val_count_mae": 0.0071,
+      "hard_negative_fp": 0,
+      "hard_negative_total": 29,
+      "raw_heic_exact": 36,
+      "raw_heic_total": 57,
+      "raw_heic_exact_pct": 63.16,
+      "raw_heic_extra_fp": 21
+    },
+    {
+      "conf_threshold": 0.45,
+      "val_exact_sku": 375,
+      "val_total": 420,
+      "val_exact_sku_pct": 89.29,
+      "val_count_mae": 0.0095,
+      "hard_negative_fp": 0,
+      "hard_negative_total": 29,
+      "raw_heic_exact": 40,
+      "raw_heic_total": 57,
+      "raw_heic_exact_pct": 70.18,
+      "raw_heic_extra_fp": 17
+    },
+    {
+      "conf_threshold": 0.5,
+      "val_exact_sku": 375,
+      "val_total": 420,
+      "val_exact_sku_pct": 89.29,
+      "val_count_mae": 0.0143,
+      "hard_negative_fp": 0,
+      "hard_negative_total": 29,
+      "raw_heic_exact": 40,
+      "raw_heic_total": 57,
+      "raw_heic_exact_pct": 70.18,
+      "raw_heic_extra_fp": 17
+    },
+    {
+      "conf_threshold": 0.55,
+      "val_exact_sku": 373,
+      "val_total": 420,
+      "val_exact_sku_pct": 88.81,
+      "val_count_mae": 0.0214,
+      "hard_negative_fp": 0,
+      "hard_negative_total": 29,
+      "raw_heic_exact": 42,
+      "raw_heic_total": 57,
+      "raw_heic_exact_pct": 73.68,
+      "raw_heic_extra_fp": 15
+    },
+    {
+      "conf_threshold": 0.6,
+      "val_exact_sku": 369,
+      "val_total": 420,
+      "val_exact_sku_pct": 87.86,
+      "val_count_mae": 0.0405,
+      "hard_negative_fp": 0,
+      "hard_negative_total": 29,
+      "raw_heic_exact": 46,
+      "raw_heic_total": 57,
+      "raw_heic_exact_pct": 80.7,
+      "raw_heic_extra_fp": 11
+    },
+    {
+      "conf_threshold": 0.65,
+      "val_exact_sku": 366,
+      "val_total": 420,
+      "val_exact_sku_pct": 87.14,
+      "val_count_mae": 0.0548,
+      "hard_negative_fp": 0,
+      "hard_negative_total": 29,
+      "raw_heic_exact": 48,
+      "raw_heic_total": 57,
+      "raw_heic_exact_pct": 84.21,
+      "raw_heic_extra_fp": 9
+    },
+    {
+      "conf_threshold": 0.7,
+      "val_exact_sku": 362,
+      "val_total": 420,
+      "val_exact_sku_pct": 86.19,
+      "val_count_mae": 0.0786,
+      "hard_negative_fp": 0,
+      "hard_negative_total": 29,
+      "raw_heic_exact": 48,
+      "raw_heic_total": 57,
+      "raw_heic_exact_pct": 84.21,
+      "raw_heic_extra_fp": 9
+    },
+    {
+      "conf_threshold": 0.73,
+      "val_exact_sku": 360,
+      "val_total": 420,
+      "val_exact_sku_pct": 85.71,
+      "val_count_mae": 0.0905,
+      "hard_negative_fp": 0,
+      "hard_negative_total": 29,
+      "raw_heic_exact": 48,
+      "raw_heic_total": 57,
+      "raw_heic_exact_pct": 84.21,
+      "raw_heic_extra_fp": 9
+    }
+  ]
+}

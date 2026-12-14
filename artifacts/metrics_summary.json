@@ -1,0 +1,61 @@
+{
+  "model": "yolo11s",
+  "stage3a_epochs_frozen": 15,
+  "stage3b_epochs_finetune": 40,
+  "overall": {
+    "mAP50": 0.9942,
+    "mAP50_95": 0.9058,
+    "Precision": 0.9811,
+    "Recall": 0.9557
+  },
+  "per_sku": {
+    "aqua_botol_600ml": {
+      "precision": 0.9876,
+      "recall": 0.8834,
+      "mAP50": 0.9773,
+      "mAP50_95": 0.8749
+    },
+    "bear_brand_susu_steril_189ml": {
+      "precision": 0.9337,
+      "recall": 1.0,
+      "mAP50": 0.9943,
+      "mAP50_95": 0.9199
+    },
+    "indomie_mi_goreng_85g": {
+      "precision": 0.9488,
+      "recall": 1.0,
+      "mAP50": 0.9979,
+      "mAP50_95": 0.9258
+    },
+    "indomie_rasa_soto_mie_70g": {
+      "precision": 1.0,
+      "recall": 0.9992,
+      "mAP50": 1.0,
+      "mAP50_95": 0.9089
+    },
+    "le_minerale_botol_600ml": {
+      "precision": 0.9839,
+      "recall": 0.871,
+      "mAP50": 0.9896,
+      "mAP50_95": 0.8825
+    },
+    "mie_sedaap_goreng_90g": {
+      "precision": 0.9948,
+      "recall": 1.0,
+      "mAP50": 1.0,
+      "mAP50_95": 0.9206
+    },
+    "teh_pucuk_harum_350ml": {
+      "precision": 1.0,
+      "recall": 0.985,
+      "mAP50": 0.9997,
+      "mAP50_95": 0.8979
+    },
+    "ultra_milk_uht_cokelat_200ml": {
+      "precision": 1.0,
+      "recall": 0.9072,
+      "mAP50": 0.9951,
+      "mAP50_95": 0.9163
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "version": "v2_cutout_disjoint_domain_randomized",
+  "total_images": 2800,
+  "img_size": 640,
+  "disjoint_cutout_split": {
+    "aqua_botol_600ml": {
+      "train": 32,
+      "val": 8
+    },
+    "bear_brand_susu_steril_189ml": {
+      "train": 27,
+      "val": 7
+    },
+    "indomie_mi_goreng_85g": {
+      "train": 52,
+      "val": 13
+    },
+    "indomie_rasa_soto_mie_70g": {
+      "train": 49,
+      "val": 12
+    },
+    "le_minerale_botol_600ml": {
+      "train": 36,
+      "val": 9
+    },
+    "mie_sedaap_goreng_90g": {
+      "train": 53,
+      "val": 13
+    },
+    "teh_pucuk_harum_350ml": {
+      "train": 30,
+      "val": 8
+    },
+    "ultra_milk_uht_cokelat_200ml": {
+      "train": 27,
+      "val": 6
+    }
+  },
+  "disjoint_backgrounds": {
+    "train": 32,
+    "val": 8
+  },
+  "indomie_miesedaap_cooccurrence_scenes": 332,
+  "splits": {
+    "val": 420,
+    "train": 2380
+  },
+  "bundle_types": {
+    "pair_triplet": 784,
+    "medium_bundle": 980,
+    "hard_negative": 196,
+    "dense_pile": 504,
+    "single": 336
+  },
+  "items_per_image_histogram": {
+    "0": 196,
+    "1": 336,
+    "2": 354,
+    "3": 430,
+    "4": 501,
+    "5": 479,
+    "6": 175,
+    "7": 168,
+    "8": 161
+  },
+  "total_instances": 10247,
+  "avg_instances_per_image": 3.66,
+  "max_observed_pairwise_iou": 0.2989,
+  "instances_per_sku": {
+    "aqua_botol_600ml": 1300,
+    "bear_brand_susu_steril_189ml": 1200,
+    "indomie_mi_goreng_85g": 1377,
+    "indomie_rasa_soto_mie_70g": 1304,
+    "le_minerale_botol_600ml": 1351,
+    "mie_sedaap_goreng_90g": 1358,
+    "teh_pucuk_harum_350ml": 1196,
+    "ultra_milk_uht_cokelat_200ml": 1161
+  }
+}

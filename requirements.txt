@@ -1,0 +1,14 @@
+# Core image, video & synthetic dataset composition dependencies (Stages 1, 3, 5)
+numpy>=1.26.0,<2.0
+opencv-python-headless>=4.10.0
+pillow>=10.4.0
+pillow-heif>=0.18.0
+tqdm>=4.66.0
+
+# Background removal & ONNX inference / calibration (Stages 2 & 5)
+# Tip: On local NVIDIA CUDA machines, replace onnxruntime with onnxruntime-gpu.
+onnxruntime>=1.20.0
+rembg>=2.0.60
+
+# Optional: Only needed if publishing local data/ folders to Hugging Face Datasets
+huggingface-hub>=0.25.0

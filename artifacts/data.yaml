@@ -1,0 +1,14 @@
+path: .
+train: ./images/train
+val: ./images/val
+
+nc: 8
+names:
+  0: aqua_botol_600ml
+  1: bear_brand_susu_steril_189ml
+  2: indomie_mi_goreng_85g
+  3: indomie_rasa_soto_mie_70g
+  4: le_minerale_botol_600ml
+  5: mie_sedaap_goreng_90g
+  6: teh_pucuk_harum_350ml
+  7: ultra_milk_uht_cokelat_200ml
